@@ -1,0 +1,7 @@
+title: NTOOL Support & Privacy
+email: datalight.tr@gmail.com
+description: NTOOL Support and Privacy pages for Microsoft Store
+baseurl: "/NTOOL"
+url: "https://metmen07.github.io"
+theme: minima
+markdown: kramdown

@@ -10,8 +10,8 @@ NTOOL is a Windows desktop application for network discovery, inventory visibili
 
 ## Quick Links
 
-- [Support](https://metmen07.github.io/NTOOL/support/)
-- [Privacy Policy](https://metmen07.github.io/NTOOL/privacy/)
+- [Support](https://metmen07.github.io/ntool-site/support/)
+- [Privacy Policy](https://metmen07.github.io/ntool-site/privacy/)
 
 ## Microsoft Store
 

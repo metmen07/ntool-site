@@ -20,13 +20,13 @@ Store alanlarında kullanılacak iki URL üretmek:
    - Source: Deploy from a branch
    - Branch: `master` veya `main` / root (repo ayarınıza göre)
 8. Yayın tamamlandığında (mevcut repo adıyla) linkler:
-   - `https://metmen07.github.io/NTOOL/support/`
-   - `https://metmen07.github.io/NTOOL/privacy/`
+   - `https://metmen07.github.io/ntool-site/support/`
+   - `https://metmen07.github.io/ntool-site/privacy/`
 
 ## Store'a Koyulacak Alanlar
 
-- Support URL: `https://metmen07.github.io/NTOOL/support/`
-- Privacy Policy URL: `https://metmen07.github.io/NTOOL/privacy/`
+- Support URL: `https://metmen07.github.io/ntool-site/support/`
+- Privacy Policy URL: `https://metmen07.github.io/ntool-site/privacy/`
 
 ## Not
 

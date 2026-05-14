@@ -15,7 +15,7 @@ Need help with NTOOL? Contact support with version details and a short problem d
 
 ## Include in Your Email
 
-- App version (example: v1.0.0)
+- App version (example: v1.1.0)
 - Windows version
 - Short issue summary
 - Steps to reproduce
